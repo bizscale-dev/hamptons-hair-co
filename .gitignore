@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+.env
+.env.*
+
+# Video recordings
+*.mp4
+*.mov
+
+# Original large source GLBs (root-level only; compressed /public/models/ files ARE committed)
+/barber chair 3d model.glb
+/barbers_scissors.glb
+/stainless_steel_black_straight_edge_barber_razor.glb
+/ucd_trimmer_kartike.glb
+/bird_scissors.glb
